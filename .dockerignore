@@ -1,0 +1,9 @@
+.git
+.gitignore
+.netlify
+storage/*.sqlite
+storage/*.sqlite-*
+storage/*.db
+public/uploads/*/*
+!public/uploads/.htaccess
+serve.bat
