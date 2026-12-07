@@ -1,0 +1,34 @@
+/* Supplementary styles for Certificate Studio */
+body {
+  font-family: 'Plus Jakarta Sans', ui-sans-serif, system-ui, -apple-system, sans-serif;
+}
+
+h1, h2, h3, h4, .font-display {
+  font-family: 'Sora', 'Plus Jakarta Sans', ui-sans-serif, sans-serif;
+}
+
+dialog::backdrop {
+  background: rgba(15, 21, 45, 0.72);
+  backdrop-filter: blur(4px);
+}
+
+.placeholder-chip {
+  transition: transform 0.12s ease, background-color 0.15s ease;
+}
+
+.placeholder-chip:hover {
+  transform: translateY(-1px);
+}
+
+.pdf-preview-frame {
+  background: repeating-conic-gradient(#f1f5f9 0% 25%, #e2e8f0 0% 50%) 50% / 16px 16px;
+}
+
+.swatch-input::-webkit-color-swatch-wrapper {
+  padding: 2px;
+}
+
+.swatch-input::-webkit-color-swatch {
+  border: 1px solid #cbd5e1;
+  border-radius: 6px;
+}

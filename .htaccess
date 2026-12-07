@@ -1,0 +1,11 @@
+<IfModule mod_rewrite.c>
+    RewriteEngine On
+
+    # Block direct web access to application internals and database storage
+    RewriteRule ^app(/|$) - [F,L]
+    RewriteRule ^storage(/|$) - [F,L]
+
+    # Forward everything else to public/
+    RewriteRule ^$ public/ [L]
+    RewriteRule ^(.*)$ public/$1 [L]
+</IfModule>

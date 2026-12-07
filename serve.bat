@@ -1,0 +1,3 @@
+@echo off
+echo Starting Certificate Studio on http://localhost:8090 ...
+php -d upload_max_filesize=15M -d post_max_size=20M -S localhost:8090 -t public

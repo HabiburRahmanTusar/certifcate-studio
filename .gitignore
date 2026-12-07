@@ -1,0 +1,13 @@
+# Runtime SQLite database & WAL files (auto-created on first run)
+/storage/*.sqlite
+/storage/*.sqlite-*
+/storage/*.db
+
+# Runtime user uploads (keep .htaccess)
+/public/uploads/*/*
+!/public/uploads/.htaccess
+
+# Platform & OS files
+.netlify/
+.DS_Store
+Thumbs.db
