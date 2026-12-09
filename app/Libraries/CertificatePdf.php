@@ -984,8 +984,9 @@ class CertificatePdf
         if ($n === 0) {
             return '';
         }
-        $pad = 4.5;
-        $cell = ($boxSize - ($pad * 2)) / $n;
+        $quietModules = 4;
+        $cell = $boxSize / ($n + ($quietModules * 2));
+        $pad = $cell * $quietModules;
         $bx = $centerX - ($boxSize / 2.0);
         $by = $centerY - ($boxSize / 2.0);
 
